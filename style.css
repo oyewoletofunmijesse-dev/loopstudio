@@ -1,0 +1,373 @@
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Alate", sans-serif;
+}
+:root {
+  --white: hsl(0, 0%, 100%);
+  --black: hsl(0, 0%, 0%);
+  --grey_lighter: hsl(0, 0%, 85%);
+}
+.header {
+  width: 100%;
+  height: 100vh;
+  background-image: url("./images/desktop/image-hero.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 3rem 5rem;
+}
+.header-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header-nav > nav > ul li {
+  list-style: none;
+  display: inline;
+  margin-left: 1rem;
+  position: relative;
+}
+.header-nav nav ul li::before {
+  content: "";
+  background-color: var(--white);
+  width: 0%;
+  height: 2px;
+  position: absolute;
+  bottom: -1rem;
+  left: 0;
+  right: 0;
+  margin: auto;
+  transition: all 0.4s ease-out;
+}
+.header-nav nav ul li:hover::before {
+  width: 50%;
+}
+.header-nav nav ul li a {
+  text-decoration: none;
+  color: var(--white);
+}
+/* .header-nav nav ul li a:hover{
+    border-bottom: 2px solid var(--white);
+} */
+.header-main {
+  margin-top: 10%;
+}
+.header-main h1 {
+  font-family: "josefin", sans-serif;
+  font-weight: 300;
+  font-size: 4rem;
+  color: var(--white);
+  width: 50%;
+  border: 1px solid var(--white);
+  padding: 2rem;
+  text-transform: uppercase;
+}
+.about{
+  width: 100%;
+  height: 100vh;
+  padding: 3rem 5rem;
+  margin-top: 5%;
+  display: flex;
+}
+.about-left,.about-right{
+  flex: 1;
+}
+.about-left img{
+  width: 100%;
+  object-fit: contain;
+}
+.about-right{
+  background-color:var(--white);
+  margin: 10% 0 0 -15%;
+  padding: 3rem 4rem;
+}
+.about-right h2{
+  font-family: "josefin sans", sans-serif ;
+  font-size: 3.5rem;
+  font-weight: 300;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+}.about-right p{
+  color:hsl(0, 0%, 85%);
+  font-weight: 400;
+}
+.gallery{
+  padding: 3rem 5rem;
+  width: 100%;
+}
+.gallery-header{
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.gallery-header h2{
+font-size: 2rem;
+font-weight: 300;
+text-transform: uppercase;
+font-family: "josefin sans", sans-serif ;
+}
+.gallery-header button{
+  background-color:var(--white);
+  padding: 0.5rem 3rem;
+  border: 1px solid var(--black);
+  cursor: pointer;
+}
+.gallery-main{
+  display: flex;
+  gap:1.5rem;
+  flex-wrap: wrap;
+}
+.gallery-main div{
+  width: 23.3%;
+  height: 25rem;
+  position: relative;
+}
+.gallery-main div:nth-child(1){
+  background-image: url("./images/desktop/image-deep-earth.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.gallery-main div:nth-child(2){
+  background-image: url("./images/desktop/image-night-arcade.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.gallery-main div:nth-child(3){
+  background-image: url("./images/desktop/image-soccer-team.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.gallery-main div:nth-child(4){
+  background-image: url("./images/desktop/image-grid.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.gallery-main div:nth-child(5){
+  background-image: url("./images/desktop/image-from-above.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.gallery-main div:nth-child(6){
+  background-image: url("./images/desktop/image-pocket-borealis.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.gallery-main div:nth-child(7){
+  background-image: url("./images/desktop/image-curiosity.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.gallery-main div:nth-child(8){
+  background-image: url("./images/desktop/image-fisheye.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.gallery-main div p{
+  position: absolute;
+  bottom: 3rem;
+  left: 2rem;
+  color: var(--white);
+  text-transform: uppercase;
+  width: 30%;
+}
+.footer{
+  width: 100%;
+  background-color: var(--black);
+  padding: 2rem 5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-left ul{
+  margin-top: 1rem;
+}
+.footer-left ul li{
+  list-style: none;
+  display: inline;
+  margin-right: 1rem;
+}
+.footer-left ul li a{
+  text-decoration: none;
+  color: var(--grey_lighter);
+}
+.footer-right{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.footer-right ul{
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+.footer-right ul li {
+  list-style: none;
+}
+.footer-right ul li a img:hover{
+transform: scale(1.5);
+transition: all 0.7s ease-in;
+}
+.footer-right p{
+  color: var(--white);
+  margin-top: 0.5rem;
+}
+.icon-menu,.mobile-btn{
+  display: none;
+} 
+.mobile-nav-container{
+  display: none;
+}
+
+@media(max-width:600px){
+  body{
+    position: relative;
+  }
+  .header{
+    padding: 3ren 2rem;
+    background-image: url("./images/mobile/image-hero.jpg");
+    height: 100%;
+  }
+  .icon-menu{
+    display:block;
+  }
+  .abeg{
+    display: none;
+  }
+  .mobile-nav-container{
+    display: flex;
+    margin-top: 2rem;
+    justify-content: space-between;
+    align-items: center;
+  }
+/* hamburger styling */
+  .header-nav nav{
+    display: none;
+    position:absolute;
+    top: 0;
+    left: 0;
+    background-color: var(--black);
+    width: 50%;
+    height: 10%;
+    padding: 2rem;
+    transition: all o.4s ease-out;
+    transform: translateX(-150%);
+  }
+  .header-nav nav.open {
+    display: block;
+    transform: translateX(0);
+}
+/* end */
+  .header-nav nav ul{
+    margin-top: 20%;
+  }
+  
+  .header-nav nav ul li{
+    display: block;
+    margin-bottom: 1.5rem;
+  }
+  .header-main{
+    margin: 40%, 0;
+  }
+  .header-main h1{
+    width: 90%;
+    font-size: 3rem;
+  }
+  .about{
+  height: 100%;
+  padding: 3rem 2rem;
+ flex-direction: column;
+ text-align: center;
+}
+.about-right{
+  width: 100%;
+  background: none;
+  margin: 0;
+  padding: 2rem;
+}
+.about-right h2{
+  font-size:3rem ;
+  margin-bottom: 1rem;
+}
+.gallery{
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.gallery-header{
+  flex-direction: column;
+  text-align: center;
+}
+.gallery-header button{
+  display: none;
+}
+.gallery-header h2{
+  font-size: 2rem;
+}
+.gallery-main{
+  flex-direction: column;
+}
+.gallery-main div{
+  width: 100%;
+  height: 10rem;
+}
+.gallery-main div:nth-child(1){
+  background-image: url("./images/mobile/image-deep-earth.jpg");
+}
+.gallery-main div:nth-child(2){
+  background-image: url("./images/mobile/image-night-arcade.jpg");
+}
+.gallery-main div:nth-child(3){
+  background-image: url("./images/mobile/image-soccer-team.jpg");
+}
+.gallery-main div:nth-child(4){
+  background-image: url("./images/mobile/image-grid.jpg");
+}
+.gallery-main div:nth-child(5){
+  background-image: url("./images/mobile/image-from-above.jpg");
+}
+.gallery-main div:nth-child(6){
+  background-image: url("./images/mobile/image-pocket-borealis.jpg");
+}
+.gallery-main div:nth-child(7){
+  background-image: url("./images/mobile/image-curiosity.jpg");
+}
+.gallery-main div:nth-child(8){
+  background-image: url("./images/mobile/image-fisheye.jpg");
+}
+.gallery-main div p {
+font-size: 1.5rem;
+}
+.mobile-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.modile-btn{
+  display: block;
+  margin-top: 5%;
+  width: fit-content;
+  padding: 1rem 3.5rem;
+  background-color: var(--white);
+  border: 1px solid var(--black);
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.footer{
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.footer-left ul li{
+  display: block;
+  margin-bottom: 1.5rem;
+}
+.footer-right ul {
+  justify-content: center;
+}
+}

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Loopstudios landing page</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-wrapper">
+        <div class="header-nav">
+          <div class="abeg"><img src="./images/logo.svg" alt="" /></div>
+          <div class="mobile-nav-container">
+              <img src="./images/logo.svg" alt="">
+              <!-- <img src="./images/icon-close.svg" alt=""> -->
+            </div>
+            
+          <nav>
+            <ul>
+              <li><a href="./About.html">About</a></li>
+              <li><a href=""> Careers</a></li>
+              <li><a href="">Events</a></li>
+              <li><a href="">Products</a></li>
+              <li><a href="">Support</a></li>
+            </ul>
+          </nav>
+          <img class="icon-menu" src="./images//icon-hamburger.svg" alt="">
+        </div>
+        <div class="header-main">
+          <h1>Immersive experiences that deliver</h1>
+        </div>
+      </div>
+    </header>
+    <section class="about">
+      <div class="about-left">
+        <img src="./images/desktop/image-interactive.jpg" alt="" />
+      </div>
+      <div class="about-right">
+        <h2>The leader in interactive VR</h2>
+        <p>
+          Founded in 2011, Loopstudios has been producing world-class virtual
+          reality projects for some of the best companies around the globe. Our
+          award-winning creations have transformed businesses through digital
+          experiences that bind to their brand.
+        </p>
+      </div>
+    </section>
+    <section class="gallery">
+      ,
+      <div class="gallery-header">
+        <h2>our creations</h2>
+        <button>see all</button>
+      </div>
+      <div class="gallery-main">
+        <div class="gallery-content">
+          <p>Deep earth</p>
+        </div>
+        <div class="gallery-content">
+          <p>Night arcade</p>
+        </div>
+        <div class="gallery-content">
+          <p>Soccer team VR</p>
+        </div>
+        <div class="gallery-content">
+          <p>The grid</p>
+        </div>
+        <div class="gallery-content">
+          <p>From up above VR</p>
+        </div>
+        <div class="gallery-content">
+          <p>Pocket borealis</p>
+        </div>
+        <div class="gallery-content">
+          <p>The curiosity</p>
+        </div>
+        <div class="gallery-content">
+          <p>Make it fisheye</p>
+        </div>
+      </div>
+      <div class="mobile-container"><button class="mobile-btn">see all</button></div>
+    </section>
+<footer class="footer">
+<div class="footer-left">
+  <img src="./images/logo.svg" alt="">
+  <ul>
+    <li><a href="">About </a></li>
+    <li><a href="">Careers</a></li>
+    <li><a href="">Events</a></li>
+    <li><a href="">Products </a></li>
+    <li><a href="">Support </a></li>
+  </ul>
+</div>
+<div class="footer-right">
+  <div class="footer-right-icons">
+    <ul>
+      <li>
+        <a href=""><img src="./images/icon-facebook.svg" alt=""></a>
+      </li>
+      <li>
+        <a href=""><img src="./images/icon-twitter.svg" alt=""></a>
+      </li>
+      <li>
+        <a href=""><img src="./images/icon-pinterest.svg" alt=""></a>
+      </li>
+      <li>
+        <a href=""><img src="./images/icon-instagram.svg" alt=""></a>
+      </li>
+    </ul>
+      <p> © 2021 Loopstudios. All rights reserved.</p>
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="#">Your Name Here</a>.
+    </div>
+  </div>
+</div>
+</footer>
+   <script>
+    // js for hamburger
+        const button = document.querySelector(".icon-menu");
+        const nav = document.querySelector (".header-nav > nav")
+            button.addEventListener("click", () => {
+    nav.classList.toggle("open");
+
+    if (nav.classList.contains("open")) {
+        button.src = "./images/icon-close.svg";
+    } else {
+        button.src = "./images/icon-hamburger.svg";
+    }
+        })
+
+    </script>
+   
+  </body>
+</html>
